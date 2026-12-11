@@ -2,8 +2,8 @@
 
 namespace MediaWiki\Extension\SpamBlacklist;
 
-use MediaWiki\CheckUser\Services\CheckUserInsert;
 use MediaWiki\Context\RequestContext;
+use MediaWiki\Extension\CheckUser\Services\CheckUserInsert;
 use MediaWiki\ExternalLinks\ExternalLinksLookup;
 use MediaWiki\Logging\LogPage;
 use MediaWiki\Logging\ManualLogEntry;
