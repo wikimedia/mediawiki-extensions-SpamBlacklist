@@ -1,0 +1,10 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-spamblacklist-example-1": "ݙو URLs کوں پابندی فہرست دے خلاف جانچو",
+	"apihelp-spamblacklist-param-url": "پابندی فہرست دے خلاف جانچݨ آلے URLs۔",
+	"apihelp-spamblacklist-summary": "ہک یا ہک توں ودھ URLs کوں سپیم پابندی فہرست دے خلاف جانچو۔"
+}
