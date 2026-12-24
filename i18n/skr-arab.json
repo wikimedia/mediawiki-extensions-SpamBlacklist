@@ -1,8 +1,23 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
-	"spam-blacklisted-email": "ممنوع ای میل پتہ"
+	"spam-blacklist": "#<!-- leave this line exactly as it is --> <pre>\n# ایں فہرست نال ملدے ٻاہرلے URLs صفحے وچ شامل کرݨ تے روکے ویسن۔\n# اے فہرست صرف ایں وکی تے اثر کریندی ہے؛ عالمی روک فہرست وی ݙیکھو۔\n# دستاویزات کیتے ݙیکھو https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:SpamBlacklist\n#\n# نحو ایں طرح ہے:\n#  * \"#\" حرف توں سطر دے اخیر تائیں سب کجھ تبصرہ ہے\n#  * ہر غیر خالی سطر ہک regex ٹکڑا ہے جیڑھا صرف URLs دے اندر میزباناں نال ملسی\n#</pre> <!-- leave this line exactly as it is -->",
+	"spam-whitelist": "#<!-- leave this line exactly as it is --> <pre>\n# ایں فہرست نال ملدے ٻاہرلے URLs روکے *نئیں* ویسن، بھانویں او\n# روک فہرست دے اندراجاں دے ذریعے روکے ونڄ سڳدے ہن۔\n#\n# نحو ایں طرح ہے:\n#  * \"#\" حرف توں سطر دے اخیر تائیں سب کجھ تبصرہ ہے\n#  * ہر غیر خالی سطر ہک regex ٹکڑا ہے جیڑھا صرف URLs دے اندر میزباناں نال ملسی\n#</pre> <!-- leave this line exactly as it is -->",
+	"email-blacklist": "#<!-- leave this line exactly as it is --> <pre>\n# ایں فہرست نال ملدے ای میل پتے رجسٹر تھیوݨ یا ای میل بھیجݨ توں روکے ویسن\n# اے فہرست صرف ایں وکی تے اثر کریندی ہے؛ عالمی روک فہرست وی ݙیکھو۔\n# دستاویزات کیتے ݙیکھو https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:SpamBlacklist\n#\n# نحو ایں طرح ہے:\n#  * \"#\" حرف توں سطر دے اخیر تائیں سب کجھ تبصرہ ہے\n#  * ہر غیر خالی سطر ہک regex ٹکڑا ہے جیڑھا صرف ای میل پتیاں دے اندر میزباناں نال ملسی\n#</pre> <!-- leave this line exactly as it is -->",
+	"email-whitelist": "#<!-- ایں سطر کوں بالکل اینویں رہݨ ݙیو --> <pre>\n# ایں فہرست نال ملدے جلدے ای میل پتے *نئیں* روکے ویسن، بھانویں اوہ روک فہرست دے اندراجاں نال روکے ونڄ سڳدے ہن۔\n#\n# نحو ایں طرح اے:\n#   * \"#\" حرف توں سطر دے آخر تئیں سب کجھ ہک تبصرہ اے\n#   * ہر غیر خالی سطر ہک ریجیکس ٹکڑا اے جیہڑا صرف ای میل پتیاں دے اندر میزباناں نال ملسی\n#</pre> <!-- ایں سطر کوں بالکل اینویں رہݨ ݙیو -->",
+	"spam-blacklisted-email": "ممنوع ای میل پتہ",
+	"spam-blacklisted-email-text": "تہاݙے ای میل پتے کوں فی الحال ٻئے ورتݨ آلیاں کوں ای میل بھیجݨ توں روکیا ڳیا اے۔",
+	"spam-blacklisted-email-signup": "ݙتے ڳئے ای میل پتے کوں فی الحال ورتݨ توں روکیا ڳیا اے۔",
+	"spam-blacklist-desc": "ریجیکس تے مبنی اینٹی سپیم اوزار جیہڑا صفحیاں وچ URL تے رجسٹرڈ ورتݨ آلیاں دے ای میل پتے روک فہرست وچ پاوݨ ݙیندا اے",
+	"log-name-spamblacklist": "سپیم روک فہرست لاگ",
+	"log-description-spamblacklist": "اے واقعات سپیم روک فہرست دے نشانے ݙسدن۔",
+	"logentry-spamblacklist-hit": "{{GENDER:$2|$1}} نے $4 شامل کرݨ دی کوشش کر تے $3 تے سپیم روک فہرست دا نشانہ بݨایا۔",
+	"right-spamblacklistlog": "سپیم روک فہرست لاگ ݙیکھو",
+	"action-spamblacklistlog": "سپیم روک فہرست لاگ ݙیکھݨ",
+	"right-sboverride": "سپیم روک فہرست توں بچو",
+	"action-sboverride": "سپیم روک فہرست توں بچݨ"
 }
